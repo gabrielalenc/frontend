@@ -1,0 +1,49 @@
+body {
+    font-family:Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+    color: white;
+}
+
+.nome-cor {
+    background-color: blue;
+}
+
+.hex {
+    background-color: #ff5733;
+    border: 5px solid #000;
+}
+
+.hex p {
+    color: #fff;
+}
+
+.rgb {
+    background-color: rgb(0, 128, 0);
+}
+
+.rgba {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+
+.hsl {
+    background-color: hsl(200, 77%, 41%);
+}
+
+.hsla {
+    background-color: hsla(300, 100%, 50%, 0.5);
+}
+
+.current {
+    color: purple;
+    border: 5px solid currentColor;
+}
+
+.opacity {
+    background-color: green;
+    opacity: 0.5;
+}
